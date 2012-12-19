@@ -3,6 +3,7 @@
 
 아침에 혼자 사과, 빵을 사서 여기 저기 구경을 하다 길을 헤매고 말았다
 10시 넘어서야 호텔에 도착하고 엘랑 세션에 들어가니 돌아가면서 자기 소개를 하고 있다
+
 ![e1](https://raw.github.com/wookay/journal/master/ErlangWorkshop/e1.jpg)
 
 쉬는 시간
