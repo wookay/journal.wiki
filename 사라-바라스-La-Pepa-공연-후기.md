@@ -160,11 +160,10 @@ PATRIA LIBERTAD 이라고 적힌 깃발이 여러 인장과 함께 내려온다.
 
 
 ### 플라멩코 참고 영상
-
- * Sara Baras, por Martinetes http://www.youtube.com/watch?v=W414clOKWhE
- * Alen Garagic & Miguel Ballester - Vals Flamenco http://www.youtube.com/watch?v=-T95if5dNqo
- * Paco de Lucía - Guajira Flamenca http://www.youtube.com/watch?v=7o1eFsEbHto
- * Enrique Morente : Fandango http://www.youtube.com/watch?v=yZr4YfVopH8
- * Camarón de la Isla - Seguiriyas http://www.youtube.com/watch?v=5xEESyNlHB8
- * sara baras solea por bulerias http://www.youtube.com/watch?v=u_kRjM8oan4
- * Sara BARAS (Sabores) - Tanguillo http://www.youtube.com/watch?v=X7qpMt5AVO8
+* Sara Baras, por Martinetes http://www.youtube.com/watch?v=W414clOKWhE
+* Alen Garagic & Miguel Ballester - Vals Flamenco http://www.youtube.com/watch?v=-T95if5dNqo
+* Paco de Lucía - Guajira Flamenca http://www.youtube.com/watch?v=7o1eFsEbHto
+* Enrique Morente : Fandango http://www.youtube.com/watch?v=yZr4YfVopH8
+* Camarón de la Isla - Seguiriyas http://www.youtube.com/watch?v=5xEESyNlHB8
+* sara baras solea por bulerias http://www.youtube.com/watch?v=u_kRjM8oan4
+* Sara BARAS (Sabores) - Tanguillo http://www.youtube.com/watch?v=X7qpMt5AVO8
