@@ -2,9 +2,9 @@
 ==============
 
 == Alliance francaise Busan
-  2012년 8월 ~ 2012년 12월  
-  http://www.afbusan.co.kr
+ * 2012년 8월 ~ 2012년 12월  
+ * http://www.afbusan.co.kr
 
 == Alliance Francaise de Nice
-  2013년 1월 7일 ~ 2013년 2월 1일
-  http://www.alliance-francaise-nice.com
+ * 2013년 1월 7일 ~ 2013년 2월 1일
+ * http://www.alliance-francaise-nice.com
