@@ -3,7 +3,7 @@
 
 ### Alliance francaise Busan
  * A1 과정
- * 2012년 8월 ~ 2012년 12월  
+ * 2012년 9월 ~ 2012년 12월  
  * http://www.afbusan.co.kr
 
 ### Alliance Francaise de Nice
