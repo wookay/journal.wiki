@@ -1,4 +1,5 @@
-http://www.flickr.com/photos/wookay/tags/aumagasindenouveautes/
+* http://www.flickr.com/photos/wookay/tags/aumagasindenouveautes/
+* http://ko.wikipedia.org/wiki/건축무한육면각체
 
 AU MAGASIN 1
 사각형의내부의사각형의내부의사각형의내부의사각형의내부의사각형.
