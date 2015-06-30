@@ -1,3 +1,6 @@
+- https://typofonderie.com/gazette/post/trip-to-the-kabk/
 - https://www.typotheque.com/studio/about
 - https://www.facebook.com/groups/7858729611/
+- http://new.typemedia.org/
 - http://creativepro.com/tdc-typeface-design-winners-2015/
+- http://robofab.com/robothon/
