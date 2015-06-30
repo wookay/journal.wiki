@@ -8,3 +8,5 @@
  - 6월 28일 일요일 Hack Day
  - 6월 29일 월요일 
  - 6월 30일 화요일 보스턴 -> 샌프란시스코
+
+* JuliaCon 2015 http://juliacon.org/
