@@ -1,5 +1,5 @@
-```
 * julia language
+```
  - variables
  - io
  - types
@@ -25,11 +25,13 @@
    - macros
  - modules
  - package system
+```
 
 * julia vs python
  - https://github.com/wookay/juliacat/wiki/julia-vs-python
 
 * packages
+```
  - Cxx.jl
  - Escher.jl
 ```
