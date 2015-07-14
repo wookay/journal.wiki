@@ -1,8 +1,9 @@
+```
 * julia language
  - variables
  - io
  - types
-   * primitive types
+   - primitive types
      - numbers
        - int
        - big
@@ -31,7 +32,7 @@
 * packages
  - Cxx.jl
  - Escher.jl
-
+```
 
 # 참고
  - http://julialang.org/images/lang.next.pdf
