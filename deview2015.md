@@ -36,5 +36,9 @@
  - Escher.jl
 ```
 
+* juliacon
+ - [JuliaCon2014]
+ - [JuliaCon2015]
+
 # 참고
  - http://julialang.org/images/lang.next.pdf
