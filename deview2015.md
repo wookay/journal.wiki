@@ -2,7 +2,7 @@
  - variables
  - io
  - types
-   - primitive types
+   * primitive types
      - numbers
        - int
        - big
