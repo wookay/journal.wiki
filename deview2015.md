@@ -23,8 +23,9 @@
    - staged function
  - meta programming
    - macros
+   - reflection
  - modules
- - package system
+ - packages
 ```
 
 * julia vs python
@@ -39,6 +40,8 @@
 * juliacon
  - [[JuliaCon 2014]]
  - [[JuliaCon 2015]]
+
+* juliakorea
 
 # 참고
  - http://julialang.org/images/lang.next.pdf
