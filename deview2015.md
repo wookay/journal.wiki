@@ -37,8 +37,8 @@
 ```
 
 * juliacon
- - [[JuliaCon2014]]
- - [[JuliaCon2015]]
+ - [[JuliaCon 2014]]
+ - [[JuliaCon 2015]]
 
 # 참고
  - http://julialang.org/images/lang.next.pdf
