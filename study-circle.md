@@ -3,7 +3,7 @@
  - MandarinX https://www.edx.org/school/mandarinx
  - 정리 https://github.com/wookay/edx/wiki/Mandarin
  - Ref
-  - https://mandarinposter.com/
+   - https://mandarinposter.com/
 
 * Coursera
  - Ableton Live https://coursera.org/learn/ableton-live
