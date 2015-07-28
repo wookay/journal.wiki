@@ -16,4 +16,4 @@
 
 
 # references
- - http://mnews.joins.com/news/article/article.aspx?Total_Id=12296789
+ - 공부하는 인간 … 북유럽선 성인 절반이 학습모임 http://mnews.joins.com/news/article/article.aspx?Total_Id=12296789
