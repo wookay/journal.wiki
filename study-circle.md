@@ -1,3 +1,4 @@
+강의 듣고 정리하려고 만든 페이지
 
 * EDX
  - MandarinX https://www.edx.org/school/mandarinx
