@@ -7,5 +7,3 @@
 
 * Cifra Club
  - Cosmic Girl Bass https://www.facebook.com/cifraclub/videos/10153503358293841
-
-* 
