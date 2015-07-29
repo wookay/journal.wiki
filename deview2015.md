@@ -3,18 +3,19 @@
  - c++11
  - rust
  - go
- - clojure
- - scala
  - C#, F#
  - python 2, python 3
- - java 8
  - ruby
    - http://tonyarcieri.com/an-open-letter-to-matz-on-ruby-type-systems
  - javascript, ECMAScript 6
  - php, hack
  - matlab, simulink
+ - R
  - haskell, idris
  - erlang, elixir
+ - clojure
+ - scala
+ - java 9
 
 * paradigms, numerical, scientific computing
  - linear algebra
