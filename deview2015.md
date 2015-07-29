@@ -1,9 +1,13 @@
 * problems, disadvantages
+ - https://en.wikipedia.org/wiki/Comparison_of_programming_languages
+ - haskell, idris
+ - scala
  - swift 1.2, 2.0
- - c++11
+ - c++ 11
+ - C# 6
+ - F#
  - rust
  - go
- - C#, F#
  - python 2, python 3
  - ruby
    - http://tonyarcieri.com/an-open-letter-to-matz-on-ruby-type-systems
@@ -11,16 +15,19 @@
  - php, hack
  - matlab, simulink
  - R
- - haskell, idris
  - erlang, elixir
  - clojure
- - scala
  - java 9
 
 * paradigms, numerical, scientific computing
  - linear algebra
  - parallel computing
  - multiple dispatch
+
+* type
+ - return type
+ - option type https://en.wikipedia.org/wiki/Option_type
+
 
 * julia language
 ```
