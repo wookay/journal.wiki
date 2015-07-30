@@ -2,6 +2,8 @@
  - http://julialang.org/publications/
  * Abstraction in Technical Computing by Jeffrey Werner Bezanson
   - https://github.com/JeffBezanson/phdthesis
+ * The Future Fast Fourier Transform?
+  - http://www.cs.tau.ac.il/~stoledo/Pubs/pp97-fft.pdf
 
 # typography 
  * Mathematical Typography by Donald E. Knuth
