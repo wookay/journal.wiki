@@ -16,6 +16,10 @@
 * Genius
  - Lecture 3: Counterintuitive Parts of Startups, and How to Have Ideas http://genius.com/Paul-graham-lecture-3-counterintuitive-parts-of-startups-and-how-to-have-ideas-annotated
 
+# Youtube
+* vocal
+ - 한민규의 올바른 발성법 - 말과 발성에 관하여 https://www.youtube.com/watch?v=m7nPRO7jWLc
+ - 한민규의 올바른 발성법 - 목에 힘빼는 법 https://www.youtube.com/watch?v=aarCb0YKx8U
 
 # references
  - 공부하는 인간 … 북유럽선 성인 절반이 학습모임 http://mnews.joins.com/news/article/article.aspx?Total_Id=12296789
