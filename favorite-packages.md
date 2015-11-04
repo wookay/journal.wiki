@@ -1,0 +1,3 @@
+- Julia https://github.com/wookay/juliacat/wiki/julia-packages
+- Go https://github.com/wookay/gocat/wiki/go-packages
+- Swift https://github.com/wookay/swift2cat/wiki/swift-packages
