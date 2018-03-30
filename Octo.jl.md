@@ -12,5 +12,6 @@ https://github.com/wookay/Octo.jl
 https://discourse.julialang.org/t/ann-octo-jl-sql-query-dsl-in-julia/9912
 
 덕분에 일주일 동안 완전 버닝 모드로 작업하여 많은 기능을 추가했다.
-3월 29일에 travis CI에 드디어 올렸다.
+
+3월 29일에 travis CI에 통과되는 것을 드디어 올렸다.
 https://travis-ci.org/wookay/Octo.jl/builds/359976228#L602
