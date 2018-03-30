@@ -1,5 +1,16 @@
+Octo.jl
+
 엄청난 SQL 쿼리 툴이라고 자랑하고 싶다.
 
 2017년 12월 부터 작업하고 있다.
 
 https://github.com/wookay/Octo.jl
+
+
+3월 23일에 discourse에 글을 올려서 좋은 반응이 있었다.
+
+https://discourse.julialang.org/t/ann-octo-jl-sql-query-dsl-in-julia/9912
+
+덕분에 일주일 동안 완전 버닝 모드로 작업하여 많은 기능을 추가했다.
+3월 29일에 travis CI에 드디어 올렸다.
+https://travis-ci.org/wookay/Octo.jl/builds/359976228#L602
