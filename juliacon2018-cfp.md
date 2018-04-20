@@ -41,3 +41,8 @@ How will your attendance benefit JuliaCon 2018? For example -- How will the comm
 
 Do you have any additional questions or notes for committee?
 
+
+
+
+### read
+ - https://blog.kadenze.com/interviews/matt-wright-max-msp-interview/
