@@ -45,6 +45,7 @@ Do you have any additional questions or notes for committee?
 
 
 ### read
- - https://blog.kadenze.com/interviews/matt-wright-max-msp-interview/
- - https://ccrma.stanford.edu/~ge/publish/files/2004-nime-on-the-fly.pdf
- - https://www.musicradar.com/news/tech/30-years-of-midi-a-brief-history-568009
+  - https://blog.kadenze.com/interviews/matt-wright-max-msp-interview/
+  - https://ccrma.stanford.edu/~ge/publish/files/2004-nime-on-the-fly.pdf
+  - https://www.musicradar.com/news/tech/30-years-of-midi-a-brief-history-568009
+  - https://github.com/kitze/awesome-conference-practices
