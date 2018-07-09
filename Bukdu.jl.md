@@ -11,5 +11,8 @@ https://github.com/wookay/Bukdu.jl/releases/tag/v0.2.0
 
 sevenstars 브랜치는 이제 master로 merge 한다.
 
+2018년 6월 25일에 Julia 0.7 버전을 위한 v0.3.0을 태그 했다.
+https://github.com/wookay/Bukdu.jl/releases/tag/v0.3.0
+
 
 태그: [[개인 프로젝트 소개]]
