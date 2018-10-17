@@ -9,7 +9,7 @@
   - 6월 29일 일요일
   - 6월 30일 월요일 새벽 시카고 -> 샌프란시스코 -> 인천공항 일정
 
-* 공유 슬라이드 http://www.slideshare.net/wookay/juliacon-1
+  - 공유 슬라이드 http://www.slideshare.net/wookay/juliacon-1
 
 * http://juliacon.org/2014/
 
