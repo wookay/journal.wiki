@@ -5,6 +5,7 @@
  - 6월 26일 목요일 컨퍼런스 첫째날
  - 6월 27일 금요일 컨퍼런스 둘째날
  - 6월 28일 토요일 Hack Day
+   ![julia 코딩 중](https://raw.github.com/wookay/journal/master/na/2014/jun28juliahackday.jpg)
  - 6월 29일 일요일
  - 6월 30일 월요일 새벽 시카고 -> 샌프란시스코 -> 인천공항 일정
 
