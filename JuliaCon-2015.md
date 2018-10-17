@@ -10,3 +10,5 @@
  - 6월 30일 화요일 보스턴 -> 샌프란시스코
 
 * JuliaCon 2015 http://juliacon.org/
+  ![단체사진](https://github.com/wookay/journal/blob/master/na/2015/juliacon2015.jpg?raw=true)
+태그: [[JuliaCon]]
