@@ -6,3 +6,6 @@ https://github.com/wookay/Jive.jl
 
 
 * 2019년 1월 10일 Jive v0.1.2 릴리즈
+
+
+태그: [[개인 프로젝트 소개]]
