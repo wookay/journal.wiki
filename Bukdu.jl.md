@@ -6,13 +6,15 @@ Bukdu.jl
 
 https://github.com/wookay/Bukdu.jl
 
-2018년 6월 24일에 Julia 0.6 버전을 위한 v0.2.0을 태그 했다.
-https://github.com/wookay/Bukdu.jl/releases/tag/v0.2.0
+* 2019년 1월 8일에 v0.4.1 릴리즈
 
-sevenstars 브랜치는 이제 master로 merge 한다.
+* 2018년 6월 25일에 Julia 0.7 버전을 위한 v0.3.0을 태그 했다.
+  https://github.com/wookay/Bukdu.jl/releases/tag/v0.3.0
 
-2018년 6월 25일에 Julia 0.7 버전을 위한 v0.3.0을 태그 했다.
-https://github.com/wookay/Bukdu.jl/releases/tag/v0.3.0
+* 2018년 6월 24일에 Julia 0.6 버전을 위한 v0.2.0을 태그 했다.
+  https://github.com/wookay/Bukdu.jl/releases/tag/v0.2.0
+
+  sevenstars 브랜치는 이제 master로 merge 한다.
 
 
 태그: [[개인 프로젝트 소개]]
