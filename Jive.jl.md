@@ -1,6 +1,6 @@
 Jive.jl
 
-테스트를 돕는 함수, 매크로 제공
+테스트 작성을 돕는 함수, 매크로 제공
 
 https://github.com/wookay/Jive.jl
 
