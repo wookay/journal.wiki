@@ -5,4 +5,4 @@ Jive.jl
 https://github.com/wookay/Jive.jl
 
 
-* 2019년 1월 10일 Octo v0.1.2 릴리즈
+* 2019년 1월 10일 Jive v0.1.2 릴리즈
