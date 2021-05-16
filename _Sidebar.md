@@ -1,1 +1,1 @@
-https://angel.co/wookyoung
+https://linktr.ee/chobtv
