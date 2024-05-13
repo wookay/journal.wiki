@@ -1,6 +1,6 @@
 중국
 
-* 운남 (雲南, 윈난성 云南省 Yunnan)
+* 운남성 (雲南省, 윈난성 云南省 Yunnan)
   - https://kr.trip.com/travel-guide/destination/yunnan-100007/
   - 沙溪古鎮 샤시구전, Shaxi Ancient Town, 검천 (劍川, 젠촨 Jiànchuān Xiàn)
    검천고성과 사계고진은 운남(雲南, Yunnan)성 대리(大理, Dali) 바이족 자치주 검천(劍川, Jianchuan)진에 위치해 있다.
@@ -8,6 +8,10 @@
    다양한 교통편으로 대리에 이른 다음 대리의 각 버스 터미널에서 검천행 버스를 이용한다. 
    대리에서 검천까지 소요 시간은 3시간, 요금은 15위안이다.
   - 束河古镇 수하구전, Shuhe Ancient Town, 려강 (麗江, 리장 Lijiang)
+
+* 강소성 (江苏省, 장쑤성 Jiāngsū)
+  - 퉁리 Tongli Ancient Town (同里古镇), located near 쑤저우 Suzhou (苏州)
+  - 저우장 진 (周庄镇, Zhōuzhuāng Zhèn)
 
 * 茅五剑 마오우젠
   - 마오타이, 우량예, 젠난춘
