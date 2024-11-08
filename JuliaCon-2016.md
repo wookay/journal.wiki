@@ -10,6 +10,9 @@
   - 6월 26일 일요일
   - 6월 27일 월요일 보스턴 -> 샌프란시스코
 
+* Swifter.jl: Scripting, REPL for iOS App Development | WooKyoung Noh | JuliaCon 2016
+  https://www.youtube.com/watch?v=Jv1JQVQYm0I
+
 * JuliaCon 2016  http://juliacon.org/2016/
   ![단체사진](https://github.com/wookay/journal/blob/master/na/2016/juliacon2016.jpg?raw=true)
 
